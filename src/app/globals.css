@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Semantic Mastery States */
+  --mastery-unverified: #64748b;
+  --mastery-unverified-surface: #f1f5f9;
+  --mastery-unverified-border: #cbd5e1;
+
+  --mastery-solid: #059669;
+  --mastery-solid-surface: #ecfdf5;
+  --mastery-solid-border: #a7f3d0;
+
+  --mastery-shaky: #d97706;
+  --mastery-shaky-surface: #fffbeb;
+  --mastery-shaky-border: #fde68a;
+
+  --mastery-flawed: #e11d48;
+  --mastery-flawed-surface: #fff1f2;
+  --mastery-flawed-border: #fecdd3;
+}
+
+@theme inline {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-mastery-unverified: var(--mastery-unverified);
+  --color-mastery-solid: var(--mastery-solid);
+  --color-mastery-shaky: var(--mastery-shaky);
+  --color-mastery-flawed: var(--mastery-flawed);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.engineering-grid {
+  background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
+  background-size: 20px 20px;
+}
