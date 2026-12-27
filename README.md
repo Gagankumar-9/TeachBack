@@ -4,9 +4,9 @@
 
 | Artifact | Location / Status |
 | :--- | :--- |
-| **Live App (Vercel)** | `PENDING_VERCEL_DEPLOY_URL` |
-| **Demo Walkthrough Video** | `PENDING_DEMO_VIDEO_URL` |
-| **GitHub Repository** | `PENDING_GITHUB_REPO_URL` |
+| **Live App (Vercel)** | [https://teachback-mauve.vercel.app/](https://teachback-mauve.vercel.app/) |
+| **Demo Walkthrough Video** | [https://youtu.be/rD5TVmlTf0M](https://youtu.be/rD5TVmlTf0M) |
+| **GitHub Repository** | [https://github.com/Gagankumar-9/TeachBack](https://github.com/Gagankumar-9/TeachBack) |
 
 ---
 
@@ -27,7 +27,7 @@ Traditional AI tutors lecture students with fluent textbook explanations, creati
 
 ## 30-Second Judge Walkthrough
 
-You can also click **`Judge Tour (30s)`** in the top header inside the app at any time, or click **`Preview Completed Recovery (+67% Delta)`** to jump directly into a complete before-and-after recovery session on the Mastery Dashboard:
+Open the [Live App](https://teachback-mauve.vercel.app/) and click **`Judge Tour (30s)`** in the top header at any time, or click **`Preview Completed Recovery (+67% Delta)`** to jump directly into a complete before-and-after recovery session on the Mastery Dashboard:
 
 1. **Build or Launch a Prerequisite DAG** — Click **Start Recursion & Base Cases** (or enter any custom topic + optional textbook excerpt).
 2. **Teach a Flawed Mental Model** — Click **Fill Flawed Explanation** → **Teach Apprentice**. Watch the apprentice extract your exact quote into the Taught-Rules Ledger and mark prerequisite nodes on the live React Flow DAG.
